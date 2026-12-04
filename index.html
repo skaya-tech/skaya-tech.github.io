@@ -3,634 +3,741 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>S. Kaya | IT-Security, IAM &amp; Cloud Specialist | ISMS &amp; SOC</title>
-    <meta name="description" content="Portfolio von S. Kaya – IT-Security, IAM &amp; Cloud Specialist (Ingenieur, B.Sc.). Microsoft 365, Entra ID, Azure Security, SOC &amp; ISMS (ISO 27001 / NIS-2).">
+    <title>S. Kaya | IT-Security, IAM &amp; Cloud Specialist | SOC &amp; ISMS</title>
+    <meta name="description" content="Portfolio von S. Kaya – IT-Security, IAM &amp; Cloud Specialist (B.Sc. Ingenieur). Microsoft 365, Entra ID, Azure Security, SOC &amp; ISMS (ISO 27001 / NIS-2) im Raum Düsseldorf / Essen (NRW).">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://skaya-tech.github.io/">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:url" content="https://skaya-tech.github.io/">
+    <meta property="og:title" content="S. Kaya | IT-Security, IAM &amp; Cloud Specialist | SOC &amp; ISMS">
+    <meta property="og:description" content="Brücke zwischen Microsoft-365-/IAM-Architektur, operativer Cyberabwehr (SOC) und ISO-27001-/NIS-2-Compliance. Raum Düsseldorf / Essen, NRW.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="S. Kaya | IT-Security, IAM &amp; Cloud Specialist">
+    <meta name="twitter:description" content="Microsoft 365, Entra ID, Azure Security, SOC &amp; ISMS (ISO 27001 / NIS-2).">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
 
-    <!-- NAVBAR -->
-    <nav class="navbar">
+    <!-- Stylesheet (im Repo unter css/style.css ablegen) -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Structured Data (Datenschutzkonform, ohne private Kontaktdaten) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "S. Kaya",
+        "jobTitle": "IT-Security, IAM & Cloud Specialist",
+        "url": "https://skaya-tech.github.io/",
+        "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "Nordrhein-Westfalen",
+            "addressCountry": "DE"
+        },
+        "sameAs": [
+            "https://github.com/skaya-tech",
+            "https://www.linkedin.com/in/s-kaya",
+            "https://www.xing.com/profile/S_Kaya"
+        ],
+        "knowsAbout": [
+            "Identity and Access Management",
+            "Microsoft 365 Security",
+            "Microsoft Entra ID",
+            "Azure Security",
+            "Security Operations Center (SOC)",
+            "ISO/IEC 27001",
+            "NIS-2 Compliance",
+            "Business Continuity Management"
+        ]
+    }
+    </script>
+</head>
+<body id="top">
+
+    <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+
+    <!-- HEADER & NAVBAR -->
+    <header class="navbar" id="navbar">
         <div class="nav-inner">
-            <a href="#" class="nav-logo">
-                <span class="bracket">&lt;</span>
+            <a href="#top" class="nav-logo" aria-label="S. Kaya Startseite">
+                <span class="bracket" aria-hidden="true">&lt;</span>
                 <span class="name">S.KAYA</span>
-                <span class="bracket">/&gt;</span>
+                <span class="bracket" aria-hidden="true">/&gt;</span>
             </a>
 
-            <ul class="nav-links">
-                <li><a href="#about" class="nav-link">Über mich</a></li>
-                <li><a href="#skills" class="nav-link">Fähigkeiten</a></li>
-                <li><a href="#certs" class="nav-link">Zertifikate</a></li>
-                <li><a href="#experience" class="nav-link">Erfahrung</a></li>
-                <li><a href="#projects" class="nav-link">Projekte</a></li>
-                <li><a href="#services" class="nav-link">Schwerpunkte</a></li>
-                <li><a href="#contact" class="nav-link">Kontakt</a></li>
-            </ul>
+            <nav aria-label="Hauptnavigation">
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">Über mich</a></li>
+                    <li><a href="#skills" class="nav-link">Fähigkeiten</a></li>
+                    <li><a href="#certs" class="nav-link">Zertifikate</a></li>
+                    <li><a href="#experience" class="nav-link">Erfahrung</a></li>
+                    <li><a href="#projects" class="nav-link">Projekte</a></li>
+                    <li><a href="#services" class="nav-link">Schwerpunkte</a></li>
+                    <li><a href="#contact" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
 
             <div class="nav-actions">
-                <a href="#contact" class="btn-cv-nav">📄 CV anfragen</a>
-                <button class="theme-btn" aria-label="Theme wechseln">🌙</button>
-                <div class="hamburger" id="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
+                <a href="#contact" class="btn-cv-nav"><span aria-hidden="true">📄</span> CV anfragen</a>
+                <button type="button" class="theme-btn" id="themeBtn" aria-label="Farbschema wechseln" aria-pressed="false">🌙</button>
+                <button type="button" class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
     <!-- MOBILE MENU -->
-    <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation" aria-hidden="true">
         <a href="#about" class="mobile-link">Über mich</a>
         <a href="#skills" class="mobile-link">Fähigkeiten</a>
         <a href="#certs" class="mobile-link">Zertifikate</a>
         <a href="#experience" class="mobile-link">Erfahrung</a>
         <a href="#projects" class="mobile-link">Projekte</a>
         <a href="#services" class="mobile-link">Schwerpunkte</a>
-        <a href="#contact" class="mobile-link">Kontakt</a>
-    </div>
+        <a href="#contact" class="mobile-link">Kontakt &amp; CV</a>
+    </nav>
 
-    <!-- HERO -->
-    <section class="hero">
-        <div class="hero-grid"></div>
-        <div class="hero-glow"></div>
-        <div class="container hero-content">
-            <div class="hero-badge">
-                <span class="pulse"></span>
-                <span>Verfügbar ab sofort · Uneingeschränkte Arbeitserlaubnis</span>
+    <main id="main-content">
+
+        <!-- HERO -->
+        <section class="hero" aria-label="Einführung">
+            <div class="hero-grid" aria-hidden="true"></div>
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-content">
+                <div class="hero-badge">
+                    <span class="pulse" aria-hidden="true"></span>
+                    <span>Verfügbar ab sofort · Uneingeschränkte Arbeitserlaubnis</span>
+                </div>
+
+                <h1>Hallo, ich bin <span class="gradient">S. Kaya</span></h1>
+
+                <p class="hero-role" aria-live="off">
+                    <span class="hero-typing">IT-Security &amp; IAM Specialist</span><span class="cursor" aria-hidden="true">|</span>
+                </p>
+
+                <p class="hero-subtitle">
+                    Brücke zwischen <strong>Microsoft-365-/IAM-Architektur</strong>, operativer <strong>Cyberabwehr (SOC)</strong> und <strong>ISO-27001-/NIS-2-Compliance</strong> – für sichere Inhouse-IT.
+                </p>
+
+                <p class="hero-location">
+                    <span aria-hidden="true">📍</span> Raum Düsseldorf / Essen, NRW &nbsp;·&nbsp;
+                    <span aria-hidden="true">🎓</span> B.Sc. Ingenieur &amp; IT-Recht &nbsp;·&nbsp;
+                    <span aria-hidden="true">🗣️</span> DE (B2, C1-Kurs) · EN (B2 Lesen / B1 Sprechen) · TR
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary"><span aria-hidden="true">🚀</span> Praxisprojekt ansehen</a>
+                    <a href="#contact" class="btn btn-outline"><span aria-hidden="true">📩</span> Kontakt &amp; CV anfragen</a>
+                    <a href="https://github.com/skaya-tech" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><span aria-hidden="true">💻</span> GitHub Portfolio</a>
+                </div>
+
+                <div class="hero-certs" aria-label="Wichtigste Zertifizierungen">
+                    <div class="hero-cert"><span class="cert-icon" aria-hidden="true">☁️</span> MS-102 Expert</div>
+                    <div class="hero-cert"><span class="cert-icon" aria-hidden="true">🔐</span> SC-300 IAM</div>
+                    <div class="hero-cert"><span class="cert-icon" aria-hidden="true">🛡️</span> SC-401 InfoSec</div>
+                    <div class="hero-cert"><span class="cert-icon" aria-hidden="true">⚡</span> AZ-500 Security</div>
+                    <div class="hero-cert"><span class="cert-icon" aria-hidden="true">🌐</span> AZ-104 Azure</div>
+                    <div class="hero-cert"><span class="cert-icon" aria-hidden="true">🎯</span> Security+</div>
+                    <div class="hero-cert"><span class="cert-icon" aria-hidden="true">📋</span> ISO 27001</div>
+                </div>
             </div>
+        </section>
 
-            <h1>Hallo, ich bin <span class="gradient">S. Kaya</span></h1>
-            <p class="hero-subtitle">
-                <span class="hero-typing">IT-Security &amp; IAM Specialist</span><span class="cursor">|</span>
-            </p>
-            <p class="hero-location">
-                📍 Raum Düsseldorf / Essen, NRW &nbsp;·&nbsp; 🇩🇪 Deutsch (B2, C1 in Vorbereitung) &nbsp;·&nbsp; 🇬🇧 English (Gut) &nbsp;·&nbsp; 🇹🇷 Türkçe(Muttersprache)
-            </p>
+        <!-- ABOUT -->
+        <section id="about" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="sec-header reveal">
+                    <span class="sec-tag" aria-hidden="true">&lt;über mich&gt;</span>
+                    <h2 id="about-heading" class="sec-title">Interdisziplinärer IT-Security, IAM &amp; Cloud Specialist</h2>
+                    <p class="sec-desc">Praxisnahe Infrastruktur- und Sicherheitskompetenz – vereint mit Risikoanalyse und IT-Recht</p>
+                </div>
 
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">🚀 Praxisprojekt ansehen</a>
-                <a href="#contact" class="btn btn-outline">📩 Kontakt aufnehmen</a>
-                <a href="https://github.com/skaya-tech" target="_blank" rel="noopener noreferrer" class="btn btn-outline">💻 GitHub Portfolio</a>
-            </div>
+                <div class="about-grid reveal">
+                    <aside class="about-card" aria-label="Profil-Überblick">
+                        <div class="about-card-emblem" aria-hidden="true">🛡️</div>
+                        <div class="about-card-title">Profil-Snapshot</div>
+                        <div class="about-card-role">Inhouse IT-Security · IAM · SOC · ISMS</div>
 
-            <div class="hero-certs">
-                <div class="hero-cert"><span class="cert-icon">☁️</span> MS-102 Expert</div>
-                <div class="hero-cert"><span class="cert-icon">🔐</span> SC-300 IAM</div>
-                <div class="hero-cert"><span class="cert-icon">🛡️</span> SC-401 InfoSec</div>
-                <div class="hero-cert"><span class="cert-icon">⚡</span> AZ-500 Security</div>
-                <div class="hero-cert"><span class="cert-icon">🌐</span> AZ-104 Azure</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about">
-        <div class="container">
-            <div class="sec-header reveal">
-                <span class="sec-tag">&lt;über mich&gt;</span>
-                <h2 class="sec-title">Interdisziplinärer IT-Security &amp; IAM Specialist</h2>
-                <p class="sec-desc">Brücke zwischen Cloud-Architektur, operativer Cyberabwehr und regulatorischer Compliance</p>
-            </div>
-
-            <div class="about-grid reveal">
-        <div class="about-photo">
-  <div class="about-photo-box">
-    <span class="placeholder">🛡️</span>
-  </div>
-  <div class="about-photo-glow"></div>
-</div>
-
-
-                <div class="about-text">
-                    <h3>Sichere Microsoft-365- &amp; Cloud-Infrastrukturen, operative SOC-Praxis und ISO-27001-Compliance</h3>
-                    <p>
-                        Ich bin ein analytischer <strong>IT-Security, IAM &amp; Cloud Specialist</strong> mit knapp zwei Jahren Praxiserfahrung in der Administration hybrider IT-Infrastrukturen (Microsoft 365, Entra ID, Active Directory, Intune), im operativen <strong>SOC-Betrieb (SIEM/EDR, Vulnerability Management)</strong> sowie im Aufbau von <strong>ISMS-Strukturen (ISO/IEC 27001, NIS-2, BCM)</strong>.
-                    </p>
-                    <p>
-                        Durch meinen akademischen Hintergrund im anerkannten <strong>Industrieingenieurwesen (B.Sc. – Risikoanalyse kritischer Systeme)</strong> und im <strong>Rechtsstudium (Schwerpunkt IT-Recht &amp; Datenschutz)</strong> übersetze ich komplexe regulatorische Anforderungen (ISO 27001, NIS-2, DSGVO, EU AI Act) wirtschaftlich, pragmatisch und revisionssicher in technische Sicherheitskontrollen.
-                    </p>
-
-                    <div class="about-meta">
-                        <div class="about-meta-item">
-                            <div class="about-meta-icon">📍</div>
-                            <div>
-                                <span class="about-meta-label">Standort</span>
-                                <span class="about-meta-value">Raum Düsseldorf / Essen, NRW</span>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">~100 %</span>
+                                <span class="stat-label">Systemverfügbarkeit im Betrieb</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">10–15</span>
+                                <span class="stat-label">SOC-Meldungen / Schicht (Live-SOC)</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">7</span>
+                                <span class="stat-label">Verifizierte Security- &amp; Cloud-Zertifikate</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">3</span>
+                                <span class="stat-label">Kernbereiche: IAM · SOC · ISMS</span>
                             </div>
                         </div>
-                        <div class="about-meta-item">
-                            <div class="about-meta-icon">💼</div>
-                            <div>
-                                <span class="about-meta-label">Verfügbarkeit</span>
-                                <span class="about-meta-value">Ab sofort (Inhouse)</span>
+                    </aside>
+
+                    <div class="about-text">
+                        <h3>Sichere Microsoft-365- &amp; Cloud-Infrastrukturen, operative SOC-Praxis und ISO-27001-Compliance</h3>
+                        <p>
+                            Ich bin ein analytischer <strong>IT-Security, IAM &amp; Cloud Specialist</strong> mit knapp zwei Jahren Praxiserfahrung in der Administration hybrider IT-Infrastrukturen (Microsoft 365, Entra ID, Active Directory, Intune, Fortinet/VPN), im <strong>24/7-Live-SOC-Betrieb</strong> (SIEM/EDR, Schwachstellenmanagement) sowie im Aufbau von <strong>ISMS-Strukturen (ISO/IEC 27001, NIS-2, BIA, BCM)</strong>.
+                        </p>
+                        <p>
+                            Durch mein anerkanntes Studium im <strong>Industrieingenieurwesen (B.Sc. – Risikoanalyse kritischer Systeme)</strong> und mein <strong>Rechtsstudium (221,5 ECTS, Schwerpunkt IT-Recht &amp; Datenschutz)</strong> übersetze ich regulatorische Anforderungen (ISO 27001, NIS-2, DSGVO, EU AI Act) realistisch, wirtschaftlich und revisionssicher in technische Kontrollen.
+                        </p>
+                        <p>
+                            Je nach ausgeschriebener Rolle – <strong>IT-Admin / IAM &amp; M365</strong>, <strong>SOC / Security Engineering</strong> oder <strong>ISMS / GRC</strong> – stelle ich Ihnen auf Anfrage gerne den passenden, vollständigen Lebenslauf inklusive Zeugnissen zur Verfügung.
+                        </p>
+
+                        <div class="about-meta">
+                            <div class="about-meta-item">
+                                <div class="about-meta-icon" aria-hidden="true">📍</div>
+                                <div>
+                                    <span class="about-meta-label">Standort</span>
+                                    <span class="about-meta-value">Raum Düsseldorf / Essen, NRW</span>
+                                </div>
+                            </div>
+                            <div class="about-meta-item">
+                                <div class="about-meta-icon" aria-hidden="true">💼</div>
+                                <div>
+                                    <span class="about-meta-label">Verfügbarkeit</span>
+                                    <span class="about-meta-value">Ab sofort (Inhouse / Hybrid)</span>
+                                </div>
+                            </div>
+                            <div class="about-meta-item">
+                                <div class="about-meta-icon" aria-hidden="true">🎓</div>
+                                <div>
+                                    <span class="about-meta-label">Akademisch</span>
+                                    <span class="about-meta-value">B.Sc. Ingenieur &amp; IT-Recht</span>
+                                </div>
+                            </div>
+                            <div class="about-meta-item">
+                                <div class="about-meta-icon" aria-hidden="true">🗣️</div>
+                                <div>
+                                    <span class="about-meta-label">Sprachen</span>
+                                    <span class="about-meta-value">DE (B2 / C1-Kurs) · EN · TR</span>
+                                </div>
+                            </div>
+                            <div class="about-meta-item">
+                                <div class="about-meta-icon" aria-hidden="true">🛡️</div>
+                                <div>
+                                    <span class="about-meta-label">Kernfokus</span>
+                                    <span class="about-meta-value">IAM · M365 · SOC · ISMS</span>
+                                </div>
+                            </div>
+                            <div class="about-meta-item">
+                                <div class="about-meta-icon" aria-hidden="true">📜</div>
+                                <div>
+                                    <span class="about-meta-label">Zertifizierungen</span>
+                                    <span class="about-meta-value">MS-102 · SC-300/401 · AZ-104/500</span>
+                                </div>
                             </div>
                         </div>
-                        <div class="about-meta-item">
-                            <div class="about-meta-icon">🎓</div>
-                            <div>
-                                <span class="about-meta-label">Akademisch</span>
-                                <span class="about-meta-value">B.Sc. Ingenieur &amp; IT-Recht</span>
-                            </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <div class="sec-header reveal">
+                    <span class="sec-tag" aria-hidden="true">&lt;fähigkeiten&gt;</span>
+                    <h2 id="skills-heading" class="sec-title">Kernkompetenzen &amp; Technologie-Stack</h2>
+                    <p class="sec-desc">Ganzheitliche Expertise über Cloud/IAM, SOC/Netzwerksicherheit und ISMS/GRC hinweg</p>
+                </div>
+
+                <div class="skills-tabs reveal" role="tablist" aria-label="Kompetenzbereiche filtern">
+                    <button type="button" class="skill-tab active" role="tab" aria-selected="true" data-filter="all">Alle Bereiche</button>
+                    <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="cloud">M365, Cloud &amp; IAM</button>
+                    <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="soc">SOC &amp; Netzwerksicherheit</button>
+                    <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="isms">ISMS, GRC &amp; Compliance</button>
+                </div>
+
+                <div class="skills-grid" id="skillsGrid">
+                    <article class="skill-card reveal" data-category="cloud">
+                        <div class="skill-card-header">
+                            <div class="skill-card-icon" aria-hidden="true">🔐</div>
+                            <h3>Identity &amp; Access Management (IAM)</h3>
                         </div>
-                        <div class="about-meta-item">
-                            <div class="about-meta-icon">🗣️</div>
-                            <div>
-                                <span class="about-meta-label">Sprachen</span>
-                                <span class="about-meta-value">DE (B2 / C1-Kurs) · EN · TR</span>
-                            </div>
+                        <div class="skill-card-tags">
+                            <span class="skill-tag">Microsoft Entra ID</span>
+                            <span class="skill-tag">RBAC &amp; Least Privilege</span>
+                            <span class="skill-tag">Conditional Access</span>
+                            <span class="skill-tag">PIM (Privileged Identity)</span>
+                            <span class="skill-tag">MFA &amp; Password Protection</span>
+                            <span class="skill-tag">External Identities (B2B)</span>
+                            <span class="skill-tag">On-/Offboarding-Prozesse</span>
+                            <span class="skill-tag">Zero Trust</span>
                         </div>
-                        <div class="about-meta-item">
-                            <div class="about-meta-icon">🛡️</div>
-                            <div>
-                                <span class="about-meta-label">Kernfokus</span>
-                                <span class="about-meta-value">IAM · M365 · SOC · ISMS</span>
-                            </div>
+                    </article>
+
+                    <article class="skill-card reveal" data-category="cloud">
+                        <div class="skill-card-header">
+                            <div class="skill-card-icon" aria-hidden="true">☁️</div>
+                            <h3>Microsoft 365, Azure &amp; Endpoint</h3>
                         </div>
-                        <div class="about-meta-item">
-                            <div class="about-meta-icon">📜</div>
-                            <div>
-                                <span class="about-meta-label">Zertifizierungen</span>
-                                <span class="about-meta-value">MS-102 · SC-300/401 · AZ-500</span>
-                            </div>
+                        <div class="skill-card-tags">
+                            <span class="skill-tag">Microsoft 365 (MS-102)</span>
+                            <span class="skill-tag">Microsoft Azure (AZ-104/500)</span>
+                            <span class="skill-tag">Microsoft Intune (MDM/MAM)</span>
+                            <span class="skill-tag">Microsoft Purview (SC-401)</span>
+                            <span class="skill-tag">Secure-Score-Optimierung</span>
+                            <span class="skill-tag">Endpoint-Compliance</span>
+                            <span class="skill-tag">Active Directory &amp; GPO</span>
+                            <span class="skill-tag">PowerShell</span>
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="skill-card reveal" data-category="soc">
+                        <div class="skill-card-header">
+                            <div class="skill-card-icon" aria-hidden="true">🔍</div>
+                            <h3>Security Operations (SOC)</h3>
+                        </div>
+                        <div class="skill-card-tags">
+                            <span class="skill-tag">SIEM (Splunk, IBM QRadar)</span>
+                            <span class="skill-tag">EDR (CrowdStrike, SentinelOne)</span>
+                            <span class="skill-tag">Alert-Triage &amp; Log-Analyse</span>
+                            <span class="skill-tag">Incident Handling &amp; Escalation</span>
+                            <span class="skill-tag">Phishing-, Malware- &amp; IOC-Analyse</span>
+                            <span class="skill-tag">Vulnerability &amp; Exposure Mgmt</span>
+                            <span class="skill-tag">Nessus &amp; CVSS-Priorisierung</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal" data-category="soc">
+                        <div class="skill-card-header">
+                            <div class="skill-card-icon" aria-hidden="true">🖥️</div>
+                            <h3>Netzwerksicherheit &amp; Infrastruktur</h3>
+                        </div>
+                        <div class="skill-card-tags">
+                            <span class="skill-tag">Fortinet-Firewalls</span>
+                            <span class="skill-tag">Site-to-Site &amp; Client VPN</span>
+                            <span class="skill-tag">System- &amp; Server-Hardening</span>
+                            <span class="skill-tag">Windows-Arbeitsplätze</span>
+                            <span class="skill-tag">Synology-Server</span>
+                            <span class="skill-tag">Backup &amp; Recovery</span>
+                            <span class="skill-tag">1st-/2nd-Level-Support</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal" data-category="isms">
+                        <div class="skill-card-header">
+                            <div class="skill-card-icon" aria-hidden="true">🏛️</div>
+                            <h3>ISMS, GRC &amp; Risikomanagement</h3>
+                        </div>
+                        <div class="skill-card-tags">
+                            <span class="skill-tag">ISO/IEC 27001:2022</span>
+                            <span class="skill-tag">NIS-2-Gap-Analysen</span>
+                            <span class="skill-tag">Risikoanalyse (ISO 31000)</span>
+                            <span class="skill-tag">Business Continuity (BCM)</span>
+                            <span class="skill-tag">Business Impact Analyse (BIA)</span>
+                            <span class="skill-tag">Interne Audits</span>
+                            <span class="skill-tag">BSI IT-Grundschutz</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal" data-category="isms">
+                        <div class="skill-card-header">
+                            <div class="skill-card-icon" aria-hidden="true">⚖️</div>
+                            <h3>Datenschutz, Richtlinien &amp; AI Governance</h3>
+                        </div>
+                        <div class="skill-card-tags">
+                            <span class="skill-tag">DSGVO-Compliance</span>
+                            <span class="skill-tag">IT-Sicherheitsrichtlinien</span>
+                            <span class="skill-tag">Information Protection</span>
+                            <span class="skill-tag">EU AI Act &amp; AI Governance</span>
+                            <span class="skill-tag">Security Awareness (Social Engineering)</span>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- SKILLS -->
-    <section id="skills">
-        <div class="container">
-            <div class="sec-header reveal">
-                <span class="sec-tag">&lt;fähigkeiten&gt;</span>
-                <h2 class="sec-title">Kernkompetenzen &amp; Technologie-Stack</h2>
-                <p class="sec-desc">Ganzheitliche Expertise über Cloud/IAM, SOC/Netzwerksicherheit und ISMS/GRC hinweg</p>
-            </div>
-
-            <div class="skills-tabs reveal">
-                <button class="skill-tab active" data-filter="all">Alle Bereiche</button>
-                <button class="skill-tab" data-filter="cloud">M365, Cloud &amp; IAM</button>
-                <button class="skill-tab" data-filter="soc">SOC &amp; Netzwerksicherheit</button>
-                <button class="skill-tab" data-filter="isms">ISMS, GRC &amp; Compliance</button>
-            </div>
-
-            <div class="skills-grid">
-                <div class="skill-card reveal" data-category="cloud">
-                    <div class="skill-card-header">
-                        <div class="skill-card-icon">🔐</div>
-                        <h3>Identity &amp; Access Management (IAM)</h3>
-                    </div>
-                    <div class="skill-card-tags">
-                        <span class="skill-tag">Microsoft Entra ID</span>
-                        <span class="skill-tag">RBAC &amp; Least Privilege</span>
-                        <span class="skill-tag">Conditional Access</span>
-                        <span class="skill-tag">MFA &amp; Password Protection</span>
-                        <span class="skill-tag">External Identities (B2B)</span>
-                        <span class="skill-tag">On-/Offboarding-Prozesse</span>
-                        <span class="skill-tag">Zero Trust</span>
-                    </div>
+        <!-- CERTIFICATIONS -->
+        <section id="certs" aria-labelledby="certs-heading">
+            <div class="container">
+                <div class="sec-header reveal">
+                    <span class="sec-tag" aria-hidden="true">&lt;zertifikate&gt;</span>
+                    <h2 id="certs-heading" class="sec-title">Zertifikate &amp; Qualifikationen</h2>
+                    <p class="sec-desc">Verifizierte Fachkompetenz in Microsoft Security, Cloud, IAM, SOC und ISMS</p>
                 </div>
 
-                <div class="skill-card reveal" data-category="cloud">
-                    <div class="skill-card-header">
-                        <div class="skill-card-icon">☁️</div>
-                        <h3>Microsoft 365, Azure &amp; Endpoint</h3>
-                    </div>
-                    <div class="skill-card-tags">
-                        <span class="skill-tag">Microsoft 365 (MS-102)</span>
-                        <span class="skill-tag">Microsoft Azure (AZ-104/500)</span>
-                        <span class="skill-tag">Microsoft Intune (MDM/MAM)</span>
-                        <span class="skill-tag">Microsoft Purview (SC-401)</span>
-                        <span class="skill-tag">Active Directory &amp; GPO</span>
-                        <span class="skill-tag">PowerShell</span>
-                    </div>
-                </div>
+                <div class="certs-grid">
+                    <article class="cert-card reveal">
+                        <div class="cert-badge" aria-hidden="true">☁️</div>
+                        <div class="cert-info">
+                            <h3>MS-102: Microsoft 365 Administrator Expert</h3>
+                            <span class="cert-issuer">Microsoft Certified · 2026</span>
+                            <div><span class="cert-status active">✓ Aktiv</span></div>
+                        </div>
+                    </article>
 
-                <div class="skill-card reveal" data-category="soc">
-                    <div class="skill-card-header">
-                        <div class="skill-card-icon">🔍</div>
-                        <h3>Security Operations (SOC)</h3>
-                    </div>
-                    <div class="skill-card-tags">
-                        <span class="skill-tag">SIEM (Splunk, IBM QRadar)</span>
-                        <span class="skill-tag">EDR (CrowdStrike, SentinelOne)</span>
-                        <span class="skill-tag">Alert-Triage &amp; Log-Analyse</span>
-                        <span class="skill-tag">Incident Handling</span>
-                        <span class="skill-tag">Phishing- &amp; Malware-Analyse</span>
-                        <span class="skill-tag">Vulnerability Mgmt (Nessus, CVSS)</span>
-                    </div>
-                </div>
+                    <article class="cert-card reveal">
+                        <div class="cert-badge" aria-hidden="true">🔐</div>
+                        <div class="cert-info">
+                            <h3>SC-300: Identity and Access Administrator Associate</h3>
+                            <span class="cert-issuer">Microsoft Certified · 2026</span>
+                            <div><span class="cert-status active">✓ Aktiv</span></div>
+                        </div>
+                    </article>
 
-                <div class="skill-card reveal" data-category="soc">
-                    <div class="skill-card-header">
-                        <div class="skill-card-icon">🖥️</div>
-                        <h3>Netzwerksicherheit &amp; Infrastruktur</h3>
-                    </div>
-                    <div class="skill-card-tags">
-                        <span class="skill-tag">Fortinet-Firewalls</span>
-                        <span class="skill-tag">Site-to-Site &amp; Client VPN</span>
-                        <span class="skill-tag">System- &amp; Server-Hardening</span>
-                        <span class="skill-tag">Windows-Arbeitsplätze</span>
-                        <span class="skill-tag">Synology-Server</span>
-                        <span class="skill-tag">Backup &amp; Recovery</span>
-                        <span class="skill-tag">1st-/2nd-Level-Support</span>
-                    </div>
-                </div>
+                    <article class="cert-card reveal">
+                        <div class="cert-badge" aria-hidden="true">🛡️</div>
+                        <div class="cert-info">
+                            <h3>SC-401: Information Security Administrator Associate</h3>
+                            <span class="cert-issuer">Microsoft Certified · 2026</span>
+                            <div><span class="cert-status active">✓ Aktiv</span></div>
+                        </div>
+                    </article>
 
-                <div class="skill-card reveal" data-category="isms">
-                    <div class="skill-card-header">
-                        <div class="skill-card-icon">🏛️</div>
-                        <h3>ISMS, GRC &amp; Risikomanagement</h3>
-                    </div>
-                    <div class="skill-card-tags">
-                        <span class="skill-tag">ISO/IEC 27001:2022</span>
-                        <span class="skill-tag">NIS-2-Gap-Analysen</span>
-                        <span class="skill-tag">Risikoanalyse (ISO 31000)</span>
-                        <span class="skill-tag">Business Continuity (BCM)</span>
-                        <span class="skill-tag">Business Impact Analyse (BIA)</span>
-                        <span class="skill-tag">Interne Audits</span>
-                        <span class="skill-tag">BSI IT-Grundschutz</span>
-                    </div>
-                </div>
+                    <article class="cert-card reveal">
+                        <div class="cert-badge" aria-hidden="true">⚡</div>
+                        <div class="cert-info">
+                            <h3>AZ-500: Azure Security Engineer Associate</h3>
+                            <span class="cert-issuer">Microsoft Certified · 2024 (erneuert 2026)</span>
+                            <div><span class="cert-status active">✓ Aktiv</span></div>
+                        </div>
+                    </article>
 
-                <div class="skill-card reveal" data-category="isms">
-                    <div class="skill-card-header">
-                        <div class="skill-card-icon">⚖️</div>
-                        <h3>Datenschutz, Richtlinien &amp; AI Governance</h3>
-                    </div>
-                    <div class="skill-card-tags">
-                        <span class="skill-tag">DSGVO-Compliance</span>
-                        <span class="skill-tag">IT-Sicherheitsrichtlinien</span>
-                        <span class="skill-tag">Information Protection</span>
-                        <span class="skill-tag">EU AI Act &amp; AI Governance</span>
-                        <span class="skill-tag">Security Awareness Schulungen</span>
-                    </div>
+                    <article class="cert-card reveal">
+                        <div class="cert-badge" aria-hidden="true">🌐</div>
+                        <div class="cert-info">
+                            <h3>AZ-104: Azure Administrator Associate</h3>
+                            <span class="cert-issuer">Microsoft Certified · 2026</span>
+                            <div><span class="cert-status active">✓ Aktiv</span></div>
+                        </div>
+                    </article>
+
+                    <article class="cert-card reveal">
+                        <div class="cert-badge" aria-hidden="true">🎯</div>
+                        <div class="cert-info">
+                            <h3>CompTIA Security+</h3>
+                            <span class="cert-issuer">CompTIA · 2024</span>
+                            <div><span class="cert-status active">✓ Aktiv</span></div>
+                        </div>
+                    </article>
+
+                    <article class="cert-card reveal">
+                        <div class="cert-badge" aria-hidden="true">📋</div>
+                        <div class="cert-info">
+                            <h3>ISO/IEC 27001:2022 Foundation</h3>
+                            <span class="cert-issuer">ISO / ISMS Standard · 2024</span>
+                            <div><span class="cert-status active">✓ Zertifiziert</span></div>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- CERTIFICATIONS -->
-    <section id="certs">
-        <div class="container">
-            <div class="sec-header reveal">
-                <span class="sec-tag">&lt;zertifikate&gt;</span>
-                <h2 class="sec-title">Zertifikate &amp; Qualifikationen</h2>
-                <p class="sec-desc">Verifizierte Fachkompetenz in Microsoft Security, Cloud, IAM und ISMS</p>
-            </div>
-
-            <div class="certs-grid">
-                <div class="cert-card reveal">
-                    <div class="cert-badge">☁️</div>
-                    <div class="cert-info">
-                        <h4>MS-102: Microsoft 365 Administrator Expert</h4>
-                        <span class="cert-issuer">Microsoft Certified · 2026</span>
-                        <div><span class="cert-status active">✓ Aktiv</span></div>
-                    </div>
+        <!-- EXPERIENCE -->
+        <section id="experience" aria-labelledby="experience-heading">
+            <div class="container">
+                <div class="sec-header reveal">
+                    <span class="sec-tag" aria-hidden="true">&lt;erfahrung&gt;</span>
+                    <h2 id="experience-heading" class="sec-title">Berufserfahrung, Weiterbildung &amp; Studium</h2>
+                    <p class="sec-desc">Operative IT-Sicherheit, Cloud-Architektur und akademisches Fundament</p>
                 </div>
 
-                <div class="cert-card reveal">
-                    <div class="cert-badge">🔐</div>
-                    <div class="cert-info">
-                        <h4>SC-300: Identity and Access Administrator Associate</h4>
-                        <span class="cert-issuer">Microsoft Certified · 2026</span>
-                        <div><span class="cert-status active">✓ Aktiv</span></div>
-                    </div>
-                </div>
+                <div class="timeline">
+                    <article class="tl-item reveal">
+                        <div class="tl-dot" aria-hidden="true"></div>
+                        <div class="tl-date">06/2026 — Heute</div>
+                        <h3>Weiterbildungen: Cloud Security, Modern Workplace &amp; AI Governance</h3>
+                        <div class="tl-company">Kiron Learning &amp; GFN Education</div>
+                        <div class="tl-desc">
+                            <ul>
+                                <li><strong>Kiron Learning (07/2026 – heute):</strong> Berufsbegleitendes Praxisprogramm <em>IT, Cloud Security &amp; AI Governance</em> (Microsoft 365, Cloud Security, EU AI Act &amp; AI Governance).</li>
+                                <li><strong>GFN Education (06/2026 – 09/2026):</strong> Intensivweiterbildung <em>Cloud &amp; Modern Workplace Architect</em> (Enterprise Information Protection, Governance-Richtlinien, Endpoint-Compliance).</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                <div class="cert-card reveal">
-                    <div class="cert-badge">🛡️</div>
-                    <div class="cert-info">
-                        <h4>SC-401: Information Security Administrator Associate</h4>
-                        <span class="cert-issuer">Microsoft Certified · 2026</span>
-                        <div><span class="cert-status active">✓ Aktiv</span></div>
-                    </div>
-                </div>
+                    <article class="tl-item reveal">
+                        <div class="tl-dot" aria-hidden="true"></div>
+                        <div class="tl-date">06/2026 — Heute</div>
+                        <h3>Ehrenamtliches Engagement</h3>
+                        <div class="tl-company">Freiwillige Feuerwehr (NRW)</div>
+                        <div class="tl-desc">
+                            <ul>
+                                <li>Grundausbildung, praktische Übungen und Einsatztraining – ausgeprägte Teamarbeit, Verantwortungsbewusstsein und strukturiertes Handeln unter Zeitdruck.</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                <div class="cert-card reveal">
-                    <div class="cert-badge">⚡</div>
-                    <div class="cert-info">
-                        <h4>AZ-500: Azure Security Engineer Associate</h4>
-                        <span class="cert-issuer">Microsoft Certified · 2024 (erneuert 2026)</span>
-                        <div><span class="cert-status active">✓ Aktiv</span></div>
-                    </div>
-                </div>
+                    <article class="tl-item reveal">
+                        <div class="tl-dot" aria-hidden="true"></div>
+                        <div class="tl-date">03/2025 — 04/2026</div>
+                        <h3>IT-Security Specialist</h3>
+                        <div class="tl-company">Alternativkraft GmbH, Düsseldorf (ca. 50 Mitarbeitende, mehrere Standorte)</div>
+                        <div class="tl-desc">
+                            <ul>
+                                <li><strong>IAM &amp; Systemadministration:</strong> Konzeption und Umsetzung strukturierter Benutzer-, Rollen- und Berechtigungsverwaltung nach dem Least-Privilege-Prinzip sowie Optimierung von On-/Offboarding-Prozessen; Administration der Synology-Serverlandschaft und Windows-Arbeitsplätze.</li>
+                                <li><strong>Netzwerk, Hardening &amp; BCM:</strong> Konfiguration und Wartung von Fortinet-Firewalls und VPN-Zugängen zur Standortvernetzung; Server-Hardening (inkl. MFA), kontinuierliches Security Monitoring und Log-Auswertung sowie Datensicherungsstrategien inkl. regelmäßiger Wiederherstellungstests (BCM).</li>
+                                <li><strong>ISMS, NIS-2 &amp; Awareness:</strong> Pionierarbeit bei der ISMS-Konzeption nach ISO/IEC 27001, IT-Bestandsaufnahme und NIS-2-Gap-Analyse, Erstellung technischer Sicherheitsrichtlinien (Passwort-, Mobilgeräte-, Backup-Konzepte, DSGVO) sowie Durchführung interner Security-Awareness-Schulungen (Social Engineering) und 1st-/2nd-Level-Support (~100 % Verfügbarkeit).</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                <div class="cert-card reveal">
-                    <div class="cert-badge">🌐</div>
-                    <div class="cert-info">
-                        <h4>AZ-104: Azure Administrator Associate</h4>
-                        <span class="cert-issuer">Microsoft Certified · 2026</span>
-                        <div><span class="cert-status active">✓ Aktiv</span></div>
-                    </div>
-                </div>
+                    <article class="tl-item reveal">
+                        <div class="tl-dot" aria-hidden="true"></div>
+                        <div class="tl-date">07/2024 — 02/2025</div>
+                        <h3>Cyber Security Analyst (SOC &amp; GRC – Praxisphase)</h3>
+                        <div class="tl-company">CyberNow Labs LLC &amp; CS VISOR GmbH, Deutschland</div>
+                        <div class="tl-desc">
+                            <ul>
+                                <li><strong>24/7-Live-SOC &amp; Incident Handling:</strong> Tägliche Triage und Auswertung von ca. 10–15 Sicherheitsmeldungen pro Schicht mittels SIEM und EDR (Splunk, IBM QRadar, CrowdStrike, SentinelOne) inkl. Phishing-, Malware- und E-Mail-Security-Analysen (Logs, Endpunkte, IPs, Domains, File-Hashes).</li>
+                                <li><strong>Vulnerability &amp; Exposure Management:</strong> Mitwirkung bei Schwachstellen-Scans (Nessus), CVSS-Risikopriorisierung sowie Threat-Analysis-, Incident-Response- und Eskalationsprozessen.</li>
+                                <li><strong>ISMS, BIA &amp; Audit-Vorbereitung:</strong> Erstellung von Sicherheitsrichtlinien, Gap-Analysen und Business-Impact-Analysen (BIA) sowie Unterstützung des CISO bei internen ISO/IEC-27001-Audits und der Zertifizierungsvorbereitung.</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                <div class="cert-card reveal">
-                    <div class="cert-badge">🎯</div>
-                    <div class="cert-info">
-                        <h4>CompTIA Security+</h4>
-                        <span class="cert-issuer">CompTIA · 2024</span>
-                        <div><span class="cert-status active">✓ Aktiv</span></div>
-                    </div>
-                </div>
+                    <article class="tl-item reveal">
+                        <div class="tl-dot" aria-hidden="true"></div>
+                        <div class="tl-date">10/2023 — 06/2024</div>
+                        <h3>Duale Weiterbildung: Cybersecurity Analyst</h3>
+                        <div class="tl-company">CS VISOR GmbH, Deutschland</div>
+                        <div class="tl-desc">
+                            <ul>
+                                <li>Schwerpunkte: Netzwerksicherheit, Schwachstellenmanagement, Incident Handling und Informationssicherheits-Managementsysteme (ISMS).</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                <div class="cert-card reveal">
-                    <div class="cert-badge">📋</div>
-                    <div class="cert-info">
-                        <h4>ISO/IEC 27001:2022 Foundation</h4>
-                        <span class="cert-issuer">ISO / ISMS Standard · 2024</span>
-                        <div><span class="cert-status active">✓ Zertifiziert</span></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <article class="tl-item reveal">
+                        <div class="tl-dot" aria-hidden="true"></div>
+                        <div class="tl-date">09/2014 — 10/2021</div>
+                        <h3>Studium der Rechtswissenschaften (221,5 ECTS / 4. Studienjahr)</h3>
+                        <div class="tl-company">Staatliche Universität (Fernstudium)</div>
+                        <div class="tl-desc">
+                            <ul>
+                                <li>Aktives Studium ab 2018 (zuvor berufstätig); umzugsbedingt vor Abschluss beendet · Schwerpunkte: IT-Recht, Compliance und Datenschutz.</li>
+                            </ul>
+                        </div>
+                    </article>
 
-    <!-- EXPERIENCE -->
-    <section id="experience">
-        <div class="container">
-            <div class="sec-header reveal">
-                <span class="sec-tag">&lt;erfahrung&gt;</span>
-                <h2 class="sec-title">Berufserfahrung, Weiterbildung &amp; Studium</h2>
-                <p class="sec-desc">Mein beruflicher und akademischer Werdegang</p>
-            </div>
+                    <article class="tl-item reveal">
+                        <div class="tl-dot" aria-hidden="true"></div>
+                        <div class="tl-date">09/2014 — 01/2017</div>
+                        <h3>Industrieingenieur (Risikoanalyse &amp; Prozesssicherheit)</h3>
+                        <div class="tl-company">Öffentlicher Dienst / Großorganisation (International)</div>
+                        <div class="tl-desc">
+                            <ul>
+                                <li>Mitverantwortung für Hochverfügbarkeit und Einsatzbereitschaft kritischer technischer Systeme über mehrere operative Einheiten hinweg (&gt; 100 Beteiligte).</li>
+                                <li>Systematische Risiko- und Fehleranalysen sowie Mitwirkung an Notfall- und Business-Continuity-Prozessen (BCM) in zeitkritischen Abläufen.</li>
+                            </ul>
+                        </div>
+                    </article>
 
-            <div class="timeline">
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">06/2026 — Heute</div>
-                    <h3>Weiterbildungen: Cloud Security, Modern Workplace &amp; AI Governance</h3>
-                    <div class="tl-company">Kiron Learning &amp; GFN Education</div>
-                    <div class="tl-desc">
-                        <ul>
-                            <li><strong>Kiron Learning (07/2026 – heute):</strong> Praxisprogramm <em>IT, Cloud Security &amp; AI Governance</em> (Microsoft 365, Cloud Security, EU AI Act &amp; AI Governance).</li>
-                            <li><strong>GFN Education (06/2026 – 09/2026):</strong> Intensivweiterbildung <em>Cloud &amp; Modern Workplace Architect</em> (Enterprise Information Protection, Governance-Richtlinien, Endpoint-Compliance).</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">06/2026 — Heute</div>
-                    <h3>Ehrenamtliches Engagement</h3>
-                    <div class="tl-company">Freiwillige Feuerwehr (NRW)</div>
-                    <div class="tl-desc">
-                        <ul>
-                            <li>Grundausbildung, praktische Übungen und Einsatztraining – ausgeprägte Teamarbeit, Verantwortungsbewusstsein und strukturiertes Handeln unter Zeitdruck.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">03/2025 — 04/2026</div>
-                    <h3>IT-Security Specialist</h3>
-                    <div class="tl-company">Alternativkraft GmbH, Düsseldorf (ca. 50 Mitarbeitende, mehrere Standorte)</div>
-                    <div class="tl-desc">
-                        <ul>
-                            <li><strong>IAM &amp; Systemadministration:</strong> Konzeption und Umsetzung strukturierter Benutzer-, Rollen- und Berechtigungsverwaltung nach dem Least-Privilege-Prinzip sowie Optimierung von On-/Offboarding-Prozessen; Administration der Synology-Serverlandschaft und Windows-Arbeitsplätze.</li>
-                            <li><strong>Netzwerk, Hardening &amp; BCM:</strong> Konfiguration und Wartung von Fortinet-Firewalls und VPN-Zugängen; Server-Hardening (inkl. MFA), kontinuierliches Log-Monitoring sowie Datensicherungsstrategien inkl. regelmäßiger Wiederherstellungstests (BCM).</li>
-                            <li><strong>ISMS, NIS-2 &amp; Awareness:</strong> IT-Bestandsaufnahme und NIS-2-Gap-Analyse, Erstellung technischer Sicherheitsrichtlinien nach ISO/IEC 27001 und DSGVO sowie Durchführung interner Security-Awareness-Schulungen und 1st-/2nd-Level-Support (~100 % Verfügbarkeit).</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">07/2024 — 02/2025</div>
-                    <h3>Cyber Security Analyst (SOC &amp; GRC – Praxisphase)</h3>
-                    <div class="tl-company">CyberNow Labs LLC &amp; CS VISOR GmbH, Deutschland</div>
-                    <div class="tl-desc">
-                        <ul>
-                            <li><strong>Live-SOC &amp; Incident Handling:</strong> Tägliche Triage und Auswertung von Sicherheitsmeldungen (10–15 Vorfälle/Schicht) mittels SIEM und EDR (Splunk, IBM QRadar, CrowdStrike, SentinelOne) inkl. Phishing-, Malware- und Log-Analysen.</li>
-                            <li><strong>Vulnerability Management:</strong> Mitwirkung bei Schwachstellen-Scans (Nessus), CVSS-Risikopriorisierung sowie Incident-Response- und Eskalationsprozessen.</li>
-                            <li><strong>ISMS &amp; Audit-Vorbereitung:</strong> Erstellung von Sicherheitsrichtlinien und Business-Impact-Analysen (BIA) sowie Unterstützung des CISO bei internen ISO/IEC-27001-Audits.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">10/2023 — 06/2024</div>
-                    <h3>Duale Weiterbildung: Cybersecurity Analyst</h3>
-                    <div class="tl-company">CS VISOR GmbH, Deutschland</div>
-                    <div class="tl-desc">
-                        <ul>
-                            <li>Schwerpunkte: Netzwerksicherheit, Schwachstellenmanagement, Incident Handling und Informationssicherheits-Managementsysteme (ISMS).</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">09/2014 — 10/2021</div>
-                    <h3>Studium der Rechtswissenschaften (221,5 ECTS / 4. Studienjahr)</h3>
-                    <div class="tl-company">Staatliche Universität (Fernstudium)</div>
-                    <div class="tl-desc">
-                        <ul>
-                            <li>Aktives Studium ab 2018 (zuvor berufstätig); umzugsbedingt vor Abschluss beendet · Schwerpunkte: IT-Recht, Compliance und Datenschutz.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">09/2014 — 01/2017</div>
-                    <h3>Industrieingenieur (Risikoanalyse &amp; Prozesssicherheit)</h3>
-                    <div class="tl-company">Öffentlicher Dienst / Großorganisation (International)</div>
-                    <div class="tl-desc">
-                        <ul>
-                            <li>Mitverantwortung für Hochverfügbarkeit und Einsatzbereitschaft kritischer technischer Systeme über mehrere operative Einheiten hinweg (&gt; 100 Beteiligte).</li>
-                            <li>Systematische Risiko- und Fehleranalysen sowie Mitwirkung an Notfall- und Business-Continuity-Prozessen (BCM).</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">09/2010 — 08/2014</div>
-                    <h3>B.Sc. Industrieingenieurwesen</h3>
-                    <div class="tl-company">Staatliche Technische Universität</div>
-                    <div class="tl-desc">
-                        <ul>
-                            <li>Offizielle Anerkennung der Berufsbezeichnung „Ingenieur“ durch die Ingenieurkammer Baden-Württemberg.</li>
-                        </ul>
-                    </div>
+                    <article class="tl-item reveal">
+                        <div class="tl-dot" aria-hidden="true"></div>
+                        <div class="tl-date">09/2010 — 08/2014</div>
+                        <h3>B.Sc. Industrieingenieurwesen</h3>
+                        <div class="tl-company">Staatliche Technische Universität</div>
+                        <div class="tl-desc">
+                            <ul>
+                                <li>Offizielle Anerkennung der Berufsbezeichnung „Ingenieur“ durch die Ingenieurkammer Baden-Württemberg.</li>
+                            </ul>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- PROJECTS -->
-    <section id="projects">
-        <div class="container">
-            <div class="sec-header reveal">
-                <span class="sec-tag">&lt;praxisprojekt &amp; portfolio&gt;</span>
-                <h2 class="sec-title">Praxisprojekt &amp; Architektur-Portfolio</h2>
-                <p class="sec-desc">Öffentlich dokumentierte Referenzarchitektur (09/2026 – heute · fortlaufender Ausbau)</p>
-            </div>
+        <!-- PROJECTS -->
+        <section id="projects" aria-labelledby="projects-heading">
+            <div class="container">
+                <div class="sec-header reveal">
+                    <span class="sec-tag" aria-hidden="true">&lt;praxisprojekt &amp; portfolio&gt;</span>
+                    <h2 id="projects-heading" class="sec-title">Praxisprojekt &amp; Architektur-Portfolio</h2>
+                    <p class="sec-desc">Öffentlich dokumentierte Referenzarchitektur (09/2026 – heute · fortlaufender Ausbau)</p>
+                </div>
 
-            <div class="projects-grid">
-                <div class="project-card reveal">
-                    <div class="project-thumb">🛡️</div>
+                <article class="project-featured reveal">
+                    <div class="project-thumb" aria-hidden="true">
+                        <span class="project-thumb-icon">🛡️</span>
+                        <span class="project-thumb-badge">Referenzarchitektur · Live auf GitHub</span>
+                    </div>
                     <div class="project-body">
                         <h3>SKAYA-IT GmbH – Hybrid Cloud, Zero Trust &amp; ISMS Architektur</h3>
                         <p>
-                            Ganzheitliche Referenzarchitektur für ein fiktives mittelständisches Modellunternehmen (85 Mitarbeitende, Standorte Düsseldorf &amp; Köln). Verbindet <strong>Microsoft Entra ID (IAM, RBAC, Conditional Access, PIM)</strong>, <strong>Microsoft 365 &amp; Purview</strong>, <strong>Azure Governance</strong> sowie <strong>Intune Endpoint Security</strong> mit den Anforderungen aus <strong>ISO/IEC 27001, NIS-2 und DSGVO</strong>.
+                            Ganzheitliche Praxis-Referenzarchitektur für ein fiktives mittelständisches Modellunternehmen (85 Mitarbeitende, Standorte Düsseldorf &amp; Köln · 25 aktiv konfigurierte Testnutzer im Lab). Verbindet <strong>Microsoft Entra ID (IAM, RBAC, Least Privilege, Conditional Access, PIM)</strong>, <strong>Microsoft 365 &amp; Purview</strong>, <strong>Secure-Score-Optimierung</strong>, <strong>Azure Governance</strong> sowie <strong>Intune Endpoint Security</strong> mit den Anforderungen aus <strong>ISO/IEC 27001, NIS-2 und DSGVO</strong>.
                         </p>
                         <div class="project-tech">
                             <span>Microsoft 365</span>
                             <span>Entra ID / IAM</span>
-                            <span>Conditional Access</span>
+                            <span>Conditional Access &amp; PIM</span>
+                            <span>Secure Score</span>
                             <span>Azure Bicep &amp; PowerShell</span>
                             <span>Intune &amp; Purview</span>
                             <span>ISO 27001 &amp; NIS-2</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/skaya-tech/skaya-it-hybrid-cloud-architecture" target="_blank" rel="noopener noreferrer">🔗 Repository auf GitHub ansehen →</a>
+                            <a href="https://github.com/skaya-tech/skaya-it-hybrid-cloud-architecture" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><span aria-hidden="true">🔗</span> Repository auf GitHub ansehen →</a>
+                            <a href="https://github.com/skaya-tech" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm"><span aria-hidden="true">💻</span> Alle Repositories (@skaya-tech)</a>
                         </div>
                     </div>
+                </article>
+
+                <div class="project-roadmap reveal" aria-label="Geplante Portfolio-Erweiterungen">
+                    <span class="roadmap-label"><span aria-hidden="true">📐</span> Laufender Ausbau:</span>
+                    <div class="roadmap-tags">
+                        <span>PowerShell-Automatisierung</span>
+                        <span>SIEM / KQL Detection Rules</span>
+                        <span>ISO-27001 &amp; NIS-2 Richtlinienvorlagen</span>
+                        <span>Zero-Trust-Dokumentation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES / SCHWERPUNKTE -->
+        <section id="services" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="sec-header reveal">
+                    <span class="sec-tag" aria-hidden="true">&lt;schwerpunkte&gt;</span>
+                    <h2 id="services-heading" class="sec-title">Fachliche Schwerpunkte</h2>
+                    <p class="sec-desc">Konkreter Mehrwert für Inhouse-IT, Security-Teams und Informationssicherheit</p>
                 </div>
 
-                <div class="project-card reveal">
-                    <div class="project-thumb">📐</div>
-                    <div class="project-body">
-                        <h3>Weitere Architektur- &amp; Security-Module (In Vorbereitung)</h3>
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="icon" aria-hidden="true">🔐</div>
+                        <h3>M365, Cloud &amp; IAM</h3>
+                        <p>Sichere Mandantenarchitektur in Microsoft 365 und Entra ID, Least-Privilege-Rollenkonzepte, Conditional Access, MFA, PIM und automatisiertes Lifecycle-Management.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="icon" aria-hidden="true">🔍</div>
+                        <h3>SOC &amp; Netzwerksicherheit</h3>
+                        <p>Operatives Security Monitoring (SIEM/EDR), Alert-Triage, Schwachstellenmanagement (Nessus/CVSS), Fortinet-Firewalls, VPN und nachhaltiges System-Hardening.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="icon" aria-hidden="true">🏛️</div>
+                        <h3>ISMS, ISO 27001 &amp; NIS-2</h3>
+                        <p>Aufbau strukturierter ISMS-Prozesse, Gap- und Risikoanalysen, Business Impact Analysen (BIA), BCM, interne Audits und praxisnahe Sicherheitsrichtlinien.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="icon" aria-hidden="true">⚖️</div>
+                        <h3>Datenschutz &amp; AI Governance</h3>
+                        <p>Rechtssichere Umsetzung technischer und organisatorischer Maßnahmen (TOMs) gemäß DSGVO, Information Protection (Purview) sowie EU AI Act Compliance.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="sec-header reveal">
+                    <span class="sec-tag" aria-hidden="true">&lt;kontakt&gt;</span>
+                    <h2 id="contact-heading" class="sec-title">Lassen Sie uns ins Gespräch kommen</h2>
+                    <p class="sec-desc">Ich suche eine Inhouse-Position im Raum Düsseldorf / Essen / NRW (vor Ort oder hybrid)</p>
+                </div>
+
+                <div class="contact-grid reveal">
+                    <div class="contact-info">
+                        <h3>Direktkontakt &amp; CV-Anfrage <span aria-hidden="true">🤝</span></h3>
                         <p>
-                            Dieser Bereich wird schrittweise um weitere praxisnahe Dokumentationen, PowerShell-Automatisierungen, SIEM/KQL-Detection-Rules sowie ISMS-/NIS-2-Richtlinienvorlagen erweitert.
+                            Sie suchen Verstärkung in den Bereichen <strong>IT-Security, IAM / Microsoft 365 Administration, SOC oder ISMS / GRC</strong>? Schreiben Sie mir direkt über das Formular oder vernetzen Sie sich über LinkedIn / Xing. Ihren fachlich passenden, vollständigen Lebenslauf inklusive Arbeitszeugnissen sende ich Ihnen umgehend zu.
                         </p>
-                        <div class="project-tech">
-                            <span>Zero Trust</span>
-                            <span>Detection Engineering</span>
-                            <span>ISMS Templates</span>
-                            <span>Automation</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/skaya-tech" target="_blank" rel="noopener noreferrer">💻 Alle Repositories auf @skaya-tech →</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- SERVICES / SCHWERPUNKTE -->
-    <section id="services">
-        <div class="container">
-            <div class="sec-header reveal">
-                <span class="sec-tag">&lt;schwerpunkte&gt;</span>
-                <h2 class="sec-title">Fachliche Schwerpunkte</h2>
-                <p class="sec-desc">Mehrwert für Inhouse-IT, Security-Teams und Informationssicherheit</p>
-            </div>
+                        <div class="contact-links">
+                            <a href="https://www.linkedin.com/in/s-kaya" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                <div class="contact-link-icon" aria-hidden="true">💼</div>
+                                <div>
+                                    <div class="contact-link-label">LinkedIn</div>
+                                    <div class="contact-link-value">linkedin.com/in/s-kaya</div>
+                                </div>
+                            </a>
 
-            <div class="services-grid">
-                <div class="service-card reveal">
-                    <div class="icon">🔐</div>
-                    <h3>M365, Cloud &amp; IAM</h3>
-                    <p>Sichere Mandantenarchitektur in Microsoft 365 und Entra ID, Least-Privilege-Rollenkonzepte, Conditional Access, MFA und automatisiertes Lifecycle-Management.</p>
-                </div>
+                            <a href="https://www.xing.com/profile/S_Kaya" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                <div class="contact-link-icon" aria-hidden="true">🔗</div>
+                                <div>
+                                    <div class="contact-link-label">Xing</div>
+                                    <div class="contact-link-value">xing.com/profile/S_Kaya</div>
+                                </div>
+                            </a>
 
-                <div class="service-card reveal">
-                    <div class="icon">🔍</div>
-                    <h3>SOC &amp; Netzwerksicherheit</h3>
-                    <p>Operatives Security Monitoring (SIEM/EDR), Alert-Triage, Schwachstellenmanagement (Nessus/CVSS), Fortinet-Firewalls, VPN und System-Hardening.</p>
-                </div>
+                            <a href="https://github.com/skaya-tech" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                <div class="contact-link-icon" aria-hidden="true">💻</div>
+                                <div>
+                                    <div class="contact-link-label">GitHub</div>
+                                    <div class="contact-link-value">github.com/skaya-tech</div>
+                                </div>
+                            </a>
 
-                <div class="service-card reveal">
-                    <div class="icon">🏛️</div>
-                    <h3>ISMS, ISO 27001 &amp; NIS-2</h3>
-                    <p>Aufbau strukturierter ISMS-Prozesse, Gap- und Risikoanalysen, Business Continuity Management (BCM), interne Audits und praxisnahe Sicherheitsrichtlinien.</p>
-                </div>
-
-                <div class="service-card reveal">
-                    <div class="icon">⚖️</div>
-                    <h3>Datenschutz &amp; AI Governance</h3>
-                    <p>Rechtssichere Umsetzung technischer und organisatorischer Maßnahmen (TOMs) gemäß DSGVO, Information Protection (Purview) sowie EU AI Act Compliance.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact">
-        <div class="container">
-            <div class="sec-header reveal">
-                <span class="sec-tag">&lt;kontakt&gt;</span>
-                <h2 class="sec-title">Lassen Sie uns ins Gespräch kommen</h2>
-                <p class="sec-desc">Ich suche eine Inhouse-Position im Raum Düsseldorf / Essen / NRW (oder hybrid)</p>
-            </div>
-
-            <div class="contact-grid reveal">
-                <div class="contact-info">
-                    <h3>Kontaktmöglichkeiten 🤝</h3>
-                    <p>
-                        Sie suchen Verstärkung in den Bereichen <strong>IT-Security, IAM / Microsoft 365 Administration, SOC oder ISMS / GRC</strong>? Kontaktieren Sie mich gerne direkt über LinkedIn, Xing oder das Formular – auf Wunsch sende ich Ihnen umgehend meinen vollständigen Lebenslauf inklusive Zeugnissen zu.
-                    </p>
-
-                    <div class="contact-links">
-                        <a href="https://www.linkedin.com/in/s-kaya" target="_blank" rel="noopener noreferrer" class="contact-link">
-                            <div class="contact-link-icon">💼</div>
-                            <div>
-                                <div class="contact-link-label">LinkedIn</div>
-                                <div class="contact-link-value">linkedin.com/in/s-kaya</div>
-                            </div>
-                        </a>
-
-                        <a href="https://www.xing.com/profile/S_Kaya" target="_blank" rel="noopener noreferrer" class="contact-link">
-                            <div class="contact-link-icon">🔗</div>
-                            <div>
-                                <div class="contact-link-label">Xing</div>
-                                <div class="contact-link-value">xing.com/profile/S_Kaya</div>
-                            </div>
-                        </a>
-
-                        <a href="https://github.com/skaya-tech" target="_blank" rel="noopener noreferrer" class="contact-link">
-                            <div class="contact-link-icon">💻</div>
-                            <div>
-                                <div class="contact-link-label">GitHub</div>
-                                <div class="contact-link-value">github.com/skaya-tech</div>
-                            </div>
-                        </a>
-
-                        <div class="contact-link">
-                            <div class="contact-link-icon">📍</div>
-                            <div>
-                                <div class="contact-link-label">Standort</div>
-                                <div class="contact-link-value">Raum Düsseldorf / Essen, NRW</div>
+                            <div class="contact-link contact-link-static">
+                                <div class="contact-link-icon" aria-hidden="true">📍</div>
+                                <div>
+                                    <div class="contact-link-label">Standort &amp; Radius</div>
+                                    <div class="contact-link-value">Raum Düsseldorf / Essen, NRW</div>
+                                </div>
                             </div>
                         </div>
                     </div>
+
+                    <!--
+                        FORMSPREE KONFIGURATION (OHNE ÖFFENTLICHE E-MAIL IM QUELLCODE):
+                        Ersetze "DEIN_FORMSPREE_ID" unten durch deine Formspree-Formular-ID
+                        (z. B. https://formspree.io/f/xabc1234).
+                        Deine private E-Mail-Adresse erscheint dadurch nirgendwo auf GitHub.
+                    -->
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/xljnrppe" method="POST" novalidate>
+                        <input type="hidden" name="_subject" value="Neue Anfrage über skaya-tech.github.io">
+                        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                        <div class="form-group">
+                            <label for="contact-name">Ihr Name / Unternehmen</label>
+                            <input type="text" id="contact-name" name="name" placeholder="z. B. Max Mustermann · Muster GmbH" autocomplete="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Geschäftliche E-Mail-Adresse</label>
+                            <input type="email" id="contact-email" name="email" placeholder="name@unternehmen.de" autocomplete="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-topic">Thema / Gewünschter Schwerpunkt</label>
+                            <select id="contact-topic" name="schwerpunkt" required>
+                                <option value="IT-Admin, Microsoft 365 & IAM">IT-Admin, Microsoft 365 &amp; IAM</option>
+                                <option value="IT-Security, SOC Analyst & Security Engineering">IT-Security, SOC &amp; Security Engineering</option>
+                                <option value="ISMS (ISO 27001), NIS-2 & GRC">ISMS (ISO 27001), NIS-2 &amp; GRC</option>
+                                <option value="Allgemeine Anfrage / CV anfordern">Allgemeine Anfrage / CV anfordern</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Ihre Nachricht</label>
+                            <textarea id="contact-message" name="message" placeholder="Kurze Infos zur Position, zum Team oder Ihrer Anfrage..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <span aria-hidden="true">✉️</span> Nachricht senden
+                        </button>
+
+                        <p class="form-privacy-note">
+                            Hinweis: Ihre Eingaben werden über Formspree verschlüsselt übertragen und ausschließlich zur Bearbeitung Ihrer Kontaktanfrage verwendet.
+                        </p>
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+                    </form>
                 </div>
-
-<form class="contact-form" id="contactForm" action="https://formsubmit.co" method="POST">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_template" value="table">
-    <div class="form-group">
-        <input type="text" name="name" placeholder="Ihr Name / Unternehmen" required>
-    </div>
-    <div class="form-group">
-        <input type="email" name="email" placeholder="Ihre geschäftliche E-Mail-Adresse" required>
-    </div>
-    <div class="form-group">
-        <input type="text" name="subject" placeholder="Betreff (z. B. Position IT-Security / IAM / ISMS)" required>
-    </div>
-    <div class="form-group">
-        <textarea name="message" placeholder="Ihre Nachricht..." required></textarea>
-    </div>
-    <button type="submit" class="btn btn-primary">✉️ Nachricht senden</button>
-</form>
-
-
-
             </div>
-        </div>
-    </section>
+        </section>
+
+    </main>
 
     <!-- FOOTER -->
     <footer class="footer">
@@ -639,13 +746,15 @@
                 © 2026 <strong>S. Kaya</strong> · IT-Security, IAM &amp; Cloud Specialist · Alle Inhalte dienen Demonstrations- und Informationszwecken.
             </div>
             <div class="footer-socials">
-                <a href="https://www.linkedin.com/in/s-kaya" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">💼</a>
-                <a href="https://www.xing.com/profile/S_Kaya" target="_blank" rel="noopener noreferrer" aria-label="Xing">🔗</a>
-                <a href="https://github.com/skaya-tech" target="_blank" rel="noopener noreferrer" aria-label="GitHub">💻</a>
+                <a href="https://www.linkedin.com/in/s-kaya" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profil öffnen">💼</a>
+                <a href="https://www.xing.com/profile/S_Kaya" target="_blank" rel="noopener noreferrer" aria-label="Xing Profil öffnen">🔗</a>
+                <a href="https://github.com/skaya-tech" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profil öffnen">💻</a>
+                <a href="#top" aria-label="Nach oben scrollen">↑</a>
             </div>
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
+    <!-- Script (im Repo unter js/main.js ablegen) -->
+    <script src="js/main.js" defer></script>
 </body>
 </html>
