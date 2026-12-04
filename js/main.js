@@ -94,22 +94,40 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
     // ---- Contact Form ----
-    const form = document.getElementById('contactForm');
+      const form = document.getElementById('contactForm');
     if (form) {
-        form.addEventListener('submit', (e) => {
+        form.addEventListener('submit', async (e) => {
             e.preventDefault();
             const btn = form.querySelector('button[type="submit"]');
             const originalHTML = btn.innerHTML;
-            btn.innerHTML = '✅ Nachricht gesendet!';
-            btn.style.background = 'linear-gradient(135deg, #10b981, #059669)';
+            btn.innerHTML = '⏳ Wird gesendet...';
             btn.disabled = true;
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    btn.innerHTML = '✅ Nachricht gesendet!';
+                    btn.style.background = 'linear-gradient(135deg, #10b981, #059669)';
+                    form.reset();
+                } else {
+                    btn.innerHTML = '❌ Fehler beim Senden';
+                    btn.style.background = 'linear-gradient(135deg, #ef4444, #dc2626)';
+                }
+            } catch (error) {
+                btn.innerHTML = '❌ Netzwerkfehler';
+                btn.style.background = 'linear-gradient(135deg, #ef4444, #dc2626)';
+            }
 
             setTimeout(() => {
                 btn.innerHTML = originalHTML;
                 btn.style.background = '';
                 btn.disabled = false;
-                form.reset();
-            }, 3000);
+            }, 3500);
         });
     }
 
